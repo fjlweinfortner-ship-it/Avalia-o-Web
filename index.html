@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inova FAG 2026</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Cabeçalho do site -->
+<header class="fag-header">
+
+   <div class="fag-logo">
+       <img src="https://api-sis.fag.edu.br/uploads/identidade-visual/curso_engenharia_software.png" alt="Logo FAG">
+    </div>
+    <nav>
+        <ul class="fag-menu">
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#programacao">Programação</a></li>
+            <li><a href="#pilares">Pilares</a></li>
+            <li><a href="#inscricao">Inscrição</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<main>
+
+    <!-- HERO -->
+    <section class="fag-hero">
+
+        <h1>INOVA FAG 2026</h1>
+        <!-- título principal -->
+
+        <h2>
+            Conectando Ideias, Transformando Carreiras e Criando o Futuro.
+        </h2>
+        <!-- slogan -->
+
+        <p>15 e 16 de Setembro de 2026</p>
+        <!-- data -->
+
+        <a href="#inscricao" class="fag-btn">
+            Garantir Minha Vaga
+        </a>
+        <!-- botão principal -->
+
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="fag-sobre">
+
+        <h2>Sobre o Evento</h2>
+        <p>O Inova FAG 2026 é um evento de tecnologia, inovação e carreira.</p>
+
+    </section>
+
+    <!-- PROGRAMACAO -->
+    <section id="programacao" class="fag-programacao">
+
+        <h2>Programação</h2>
+
+        <article class="fag-timeline">
+
+            <p><strong>08:00</strong> - Credenciamento</p>
+            <p><strong>09:00</strong> - Abertura Oficial</p>
+            <p><strong>10:00</strong> - Inteligência Artificial</p>
+
+        </article>
+
+    </section>
+
+    <!-- PILARES -->
+    <section id="pilares" class="fag-pilares">
+
+        <article class="fag-card">
+            <h3>💻 Tecnologia</h3>
+            <p>Programação, IA e transformação digital.</p>
+        </article>
+
+        <article class="fag-card">
+            <h3>🚀 Empreendedorismo</h3>
+            <p>Startups e inovação nos negócios.</p>
+        </article>
+
+        <article class="fag-card">
+            <h3>🔬 Ciência</h3>
+            <p>Pesquisa e desenvolvimento tecnológico.</p>
+        </article>
+
+    </section>
+
+    <!-- ESTATISTICAS -->
+    <section class="fag-estatisticas">
+
+        <article>
+            <h3>50+</h3>
+            <p>Palestrantes</p>
+        </article>
+
+        <article>
+            <h3>2000+</h3>
+            <p>Participantes</p>
+        </article>
+
+        <article>
+            <h3>30+</h3>
+            <p>Empresas</p>
+        </article>
+
+        <article>
+            <h3>20h</h3>
+            <p>Conteúdo</p>
+        </article>
+
+    </section>
+
+    <!-- PALESTRANTES -->
+    <section class="fag-palestrantes">
+
+        <h2>Palestrantes</h2>
+
+        <article class="fag-card">
+            <h3>Felipe Lisboa</h3>
+            <p>Cantor de musica Gospel.</p>
+        </article>
+
+        <article class="fag-card">
+            <h3>Rafael Moura</h3>
+            <p>Ceo da Ambev.</p>
+        </article>
+
+        <article class="fag-card">
+            <h3>Luiz Cerutti</h3>
+            <p>Goleiro do Santos.</p>
+        </article>
+
+    </section>
+
+    <!-- CAIXA INTERATIVA (CLICK MUDA TEXTO E COR) -->
+    <section class="fag-caixa">
+
+        <h2>Caixa Interativa</h2>
+
+        <p id="textoCaixa">
+            Clique no botão para mudar o texto
+        </p>
+        <!-- texto que muda ao clicar -->
+
+        <button class="fag-btn" onclick="mudarTexto()">
+            Clique aqui
+        </button>
+        <!-- botão que executa ação -->
+
+    </section>
+
+    <!-- FORMULARIO -->
+    <section id="inscricao" class="fag-formulario">
+
+        <h2>Inscrição</h2>
+
+        <input type="text" id="inputNome" placeholder="Nome Completo">
+        <!-- input nome -->
+
+        <input type="email" id="inputEmail" placeholder="E-mail">
+        <!-- input email -->
+
+        <select id="selectCurso">
+
+            <option value="">Selecione um Curso</option>
+            <option>Engenharia de Software</option>
+            <option>Administração</option>
+            <option>Direito</option>
+            <option>Agronomia</option>
+            <option>Psicologia</option>
+            <option>Arquitetura</option>
+
+        </select>
+        <!-- select curso -->
+
+        <button class="fag-btn" onclick="validarInscricao()">
+            Inscrever-se
+        </button>
+        <!-- botão valida formulário -->
+
+        <p id="mensagem"></p>
+        <!-- mensagem de sucesso ou erro -->
+
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="fag-footer">
+    <p>Inova FAG 2026</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
